@@ -7,5 +7,9 @@ A lo largo de la wiki se presentarán los criterios de diseño, el desarrollo te
 Realizar un wall-e (un robot seguidor de luz) por medio de un sistema eléctrico-electrónico, en donde al detectar la luz el robot se mueva hacia ella, por medio de la implementación correcta de los materiales, montaje adecuado de un circuito y simulación exitosa de este, con el fin de demostrar los aprendizajes adquiridos a lo largo de la materia. 
 
 ## Objetivos específicos 
-* Funcion 1
-* funcion 2
+* Por medio de LEDs se indica el funcionamiento adecuado del robot.
+* A través de fotoresistencias, wall-e sigue la luz y en caso de estar sin luz se quedará sin movimiento o reduce su velocidad. 
+* Implementación adecuada de los materiales a utilizar. 
+* Construcción correcta del sistema eléctrico-electrónico. 
+* Simulación funcional en proteus del circuito diseñado. 
+

@@ -4,7 +4,7 @@ A lo largo de la wiki se presentarán los criterios de diseño, el desarrollo te
 
 # Objetivos
 ## Objetivo General
-Que funcione bieeen 
+Realizar un wall-e (un robot seguidor de luz) por medio de un sistema eléctrico-electrónico, en donde al detectar la luz el robot se mueva hacia ella, por medio de la implementación correcta de los materiales, montaje adecuado de un circuito y simulación exitosa de este, con el fin de demostrar los aprendizajes adquiridos a lo largo de la materia. 
 
 ## Objetivos específicos 
 * Funcion 1
